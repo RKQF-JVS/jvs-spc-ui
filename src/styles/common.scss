@@ -1,0 +1,432 @@
+* {
+  @include SourceHanSansCN-Regular;
+}
+:root {
+  --el-color-primary: #1e6fff !important;
+  --el-color-primary-light-3: #1d6bf5 !important;
+  --el-color-primary-light-5: #8eb7ff !important;
+  --el-color-primary-dark-2: #1b64e5 !important;
+  --el-color-success: #36b452 !important;
+  --el-color-success-light-3: #39bd56 !important;
+  --el-color-success-light-5: #6dbe7f !important;
+  --el-color-success-dark-2: #32a64b !important;
+  --el-box-shadow-drak: -5px 0px 10px 0px rgba(54, 59, 76, 0.1) !important;
+
+  --el-button-text-color: #363b4c !important;
+  --el-button-ctive-border-color: #fff !important;
+  --el-button-active-border-color: #eeeff0 !important;
+  --el-button-hover-border-color: #eeeff0 !important;
+
+  --el-tree-node-hover-bg-color: #eeeff0 !important;
+  --el-disabled-text-color: var(--jvs-text-color);
+}
+body {
+  overflow: hidden;
+}
+.el-drawer {
+  box-shadow: -5px 0px 10px 0px rgba(54, 59, 76, 0.1);
+}
+.el-overlay {
+  --el-overlay-color-lighter: rgba(54, 59, 76, 0.5);
+}
+.el-button:focus,
+.el-button.is-focus {
+  outline: none !important;
+}
+.el-input__inner {
+  padding: 0 !important;
+  outline: none !important;
+  border: none !important;
+  background: none !important;
+  height: auto !important;
+}
+.el-input-number .el-input__inner {
+  height: calc(var(--el-input-height, 30px) - 2px) !important;
+}
+
+/* ==========================================================================
+   公共工具类
+   ========================================================================== */
+
+.d-f-ac-jc   { display: flex; align-items: center; justify-content: center; }
+.d-f-ac      { display: flex; align-items: center; }
+.d-f-jc      { display: flex; justify-content: center; }
+.d-f-ac-jbt  { display: flex; align-items: center; justify-content: space-between; }
+
+.g-g-8  { grid-gap: 8px; }
+.g-g-12 { grid-gap: 12px; }
+.g-g-16 { grid-gap: 16px; }
+
+.text-overflow-ellipsis { width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.custom-disable         { cursor: no-drop; color: #d7d8db; }
+.disabled               { cursor: not-allowed !important; }
+.disabled-click         { cursor: not-allowed !important; color: #d7d8db !important; }
+.hover-back             { border-radius: 4px; padding: 0 6px; &:hover { background: var(--jvs-background) !important; } }
+.no-resize textarea     { resize: none !important; }
+.form-left .el-input-number .el-input__inner { text-align: left; }
+.width-220              { width: 220px !important; }
+.modal-trans            { background-color: transparent !important; }
+.font-family-regular    { font-family: SourceHanSansCN-Regular !important; }
+.inline-form-box        { display: flex; align-items: center; width: 100%; .el-icon { margin-left: 10px; cursor: pointer; } }
+.common-icon-small      { width: 14px; height: 14px; }
+.common-icon-large      { width: 18px; height: 18px; }
+.common-avatar-small    { cursor: pointer; overflow: hidden; font-size: 10px; color: var(--jvs-text-light-color); width: 24px; height: 24px; border-radius: 4px; line-height: 24px; text-align: center; }
+.handle-icon            { width: 14px; height: 14px; min-width: 14px; min-height: 14px; }
+.circular               { animation: loading-rotate 2s linear infinite; }
+
+/* ==========================================================================
+   表单（Form）公共样式
+   ========================================================================== */
+
+/* 灰色背景输入框 */
+.custom-form {
+  --el-input-bg-color: #f5f6f7;
+  .el-form-item:last-child { margin-bottom: 0; }
+  .el-date-editor.el-input__wrapper {
+    --el-fill-color-blank: #f5f6f7;
+    box-shadow: none !important;
+  }
+  .el-select .el-select__wrapper {
+    background: var(--jvs-background);
+    box-shadow: none !important;
+  }
+  .el-input .el-input__wrapper {
+    --el-fill-color-blank: #f5f6f7;
+    background: var(--jvs-background) !important;
+    box-shadow: none !important;
+  }
+  .el-input__count {
+    background: var(--jvs-background);
+    .el-input__count-inner { background: var(--jvs-background); }
+  }
+  textarea {
+    background: var(--jvs-background) !important;
+    box-shadow: none !important;
+  }
+}
+
+/* 白色背景输入框 */
+.custom-form-white {
+  --el-input-bg-color: #fff;
+  .el-form-item:last-child { margin-bottom: 0; }
+  .el-date-editor.el-input__wrapper {
+    --el-fill-color-blank: #fff;
+    box-shadow: none !important;
+  }
+  .el-select .el-select__wrapper {
+    background: #fff;
+    box-shadow: none !important;
+  }
+  .el-input .el-input__wrapper {
+    --el-fill-color-blank: #fff;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+  .el-input__count {
+    background: #fff;
+    .el-input__count-inner { background: #fff; }
+  }
+  textarea {
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+}
+
+/* 表单字段标题 */
+.custom-form-title {
+  @include SourceHanSansCN-Bold;
+  color: #363b4c;
+  height: 24px;
+  line-height: 24px;
+  width: 100%;
+  .require { color: #ff194c; margin-right: 2px; }
+}
+
+/* 字段说明文字 */
+.custom-form-explain {
+  color: var(--jvs-explain-color);
+  height: 24px; line-height: 24px;
+  font-size: 12px; width: 100%;
+}
+
+/* 通用输入框容器 */
+.custom-form-input-box {
+  width: 100%;
+  background: var(--jvs-background) !important;
+  height: 32px;
+  border-radius: var(--el-input-border-radius, var(--el-border-radius-base));
+  padding: 0px 11px;
+  box-sizing: border-box;
+}
+
+/* 行内表单项 */
+.custom-form-item-inline {
+  display: grid;
+  .el-form-item__content .el-input-number { width: 100% !important; }
+}
+
+/* ==========================================================================
+   弹窗（Dialog）公共样式
+   ========================================================================== */
+
+.custom-dialog {
+  border-radius: 6px !important;
+  overflow: hidden !important;
+  .el-dialog__header { margin: 0px !important; padding: 0px !important; }
+  .el-dialog__body   { padding: 0px !important; border-radius: 6px; overflow: hidden; }
+  .el-dialog__footer { padding: 0px !important; }
+}
+.custom-dialog-visible {
+  overflow: visible !important;
+  .el-dialog__body { overflow: visible !important; }
+}
+.dialog-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-dialog-header {
+  height: 48px;
+  background: var(--jvs-background);
+  padding: 0px 16px 0px 24px;
+  display: flex; justify-content: space-between; align-items: center;
+  .title-box {
+    @include SourceHanSansCN-Bold;
+    font-size: 14px; color: #363b4c;
+    .title { font-size: 14px; color: #363b4c; }
+    .tips  { font-size: 12px; color: #6f7588; }
+  }
+  .close-icon { width: 16px; height: 16px; cursor: pointer; }
+}
+
+.custom-dialog-body {
+  padding: 24px 24px;
+  --el-input-bg-color: #f5f6f7;
+  .el-form-item:last-child { margin-bottom: 0; }
+  .el-input-number { width: 100%; }
+  .el-select { width: 100%; }
+  .el-input .el-input__wrapper {
+    --el-fill-color-blank: #f5f6f7;
+    background: var(--jvs-background); box-shadow: none !important;
+  }
+  textarea { background: var(--jvs-background); box-shadow: none !important; resize: none; }
+}
+
+.custom-dialog-footer {
+  padding: 16px;
+  box-sizing: border-box;
+  height: 60px;
+  display: flex; align-items: center; justify-content: end;
+  border-top: 1px solid #eeeff0;
+}
+
+/* ==========================================================================
+   抽屉（Drawer）公共样式
+   ========================================================================== */
+
+.custom-drawer {
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  .el-drawer__header {
+    padding: 0px; margin: 0px;
+    .custom-drawer-title {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 24px; border-bottom: 1px solid #eeeff0;
+      .title {
+        @include SourceHanSansCN-Bold; color: #363b4c; font-size: 20px;
+        display: flex; align-items: center;
+      }
+      .title-action {
+        .action-icon { width: 16px; height: 16px; min-width: 16px; cursor: pointer; }
+        .action-icon + .action-icon { margin-left: 16px; }
+      }
+    }
+  }
+  .el-drawer__body {
+    padding: 0px;
+    .custom-drawer-body {
+      height: 100%;
+      --el-disabled-text-color: var(--jvs-text-color);
+      .el-input-number { width: 100%; }
+      .el-input .el-input__wrapper {
+        background: var(--jvs-background); box-shadow: none !important;
+      }
+      .el-select .el-select__wrapper {
+        background: var(--jvs-background); box-shadow: none !important;
+      }
+    }
+  }
+  .el-drawer__footer { padding: 16px 24px 24px; }
+}
+.custom-drawer-modal { background: rgba(255, 255, 255, 0); }
+.show-drawer-border  { border-top: 1px solid #eeeff0; }
+.footer-left         { display: flex; align-items: center; justify-content: flex-start; }
+.footer-right        { display: flex; align-items: center; justify-content: flex-end; }
+
+/* ==========================================================================
+   列表页（Table + Pagination）公共样式
+   ========================================================================== */
+
+.custom-table-header-class {
+  color: #363b4c;
+  font-size: 12px;
+  background: var(--jvs-background) !important;
+  th { background: var(--jvs-background) !important; }
+}
+
+.custom-table-v2-header {
+  .el-table-v2__header-cell {
+    background: #f5f6f7; color: #363b4c; font-weight: normal;
+  }
+  .el-table-v2__header-cell-text {
+    width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    @include SourceHanSansCN-Bold;
+  }
+}
+
+.page-box {
+  width: 100%; height: 100%;
+  padding: 16px 24px; box-sizing: border-box;
+  display: flex; flex-direction: column; grid-gap: 16px;
+  .page-table { width: 100%; height: calc(100% - 50px); }
+}
+
+.pagination-box {
+  height: 60px; width: 100%;
+  display: flex; justify-content: end;
+}
+
+.list-top-actions { padding: 0px 20px 10px; }
+.custom-table-actions-box { display: flex; align-items: center; }
+.custom-text-button { cursor: pointer; }
+.custom-more-button { transform: rotate(90deg); }
+.custom-search-button {
+  background: #e4edff !important;
+  border-radius: 4px !important;
+  border: 1px solid #1e6fff !important;
+  color: #1e6fff !important;
+}
+
+/* ==========================================================================
+   菜单项公共样式
+   ========================================================================== */
+
+.custom-search-input {
+  display: flex;
+  background: var(--jvs-background);
+  border-radius: 4px; align-items: center;
+  .search-line { width: 1px; height: 14px; background: #c2c5cf; margin-left: 12px; }
+  .el-input .el-input__wrapper { background: var(--jvs-background) !important; box-shadow: none !important; }
+}
+
+.custom-menu-item {
+  height: 36px; border-radius: 4px; cursor: pointer;
+  display: flex; align-items: center;
+  padding: 0 16px; margin-bottom: 4px;
+  &:last-child { margin-bottom: 0; }
+  &:hover { background: var(--jvs-menu-background); color: var(--jvs-primary-color); }
+}
+.custom-menu-item-active { background: var(--jvs-menu-background); color: var(--jvs-primary-color); }
+.menu-icon { width: 14px; height: 14px; margin-right: 8px; }
+
+/* ==========================================================================
+   其他公共样式
+   ========================================================================== */
+
+.custom-popover { padding: 0 !important; }
+.custom-popper-class { box-sizing: border-box !important; padding: 0px !important; }
+
+/* 标签组件 */
+.jvs-tag {
+  display: inline-flex; align-items: center;
+  height: 20px; line-height: 20px;
+  padding: 2px 8px; border-radius: 4px;
+  font-size: 12px;
+  color: var(--jvs-text-color);
+  background-color: var(--jvs-background);
+  .el-icon { margin-right: 4px; }
+}
+.jvs-tag-info {
+  color: var(--jvs-text-color);
+  background-color: var(--jvs-text-light-color);
+  border: 1px solid var(--jvs-border-color);
+}
+
+/* 按钮覆盖 */
+.custom-button {
+  .el-button { border: none; background-color: var(--jvs-background); }
+  .el-button--primary { border: none; background-color: var(--jvs-primary-color); }
+}
+
+/* ==========================================================================
+   SPC 业务样式
+   ========================================================================== */
+
+//.spc-premium-card {
+//  //background: var(--jvs-background-light, #ffffff);
+//  //border-radius: 8px;
+//  //padding: 20px;
+//  //box-shadow: 0 4px 18px rgba(0, 0, 0, 0.02), 0 1px 3px rgba(0, 0, 0, 0.02);
+//  //transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+//  //box-sizing: border-box;
+//
+//  //&:hover {
+//  //  transform: translateY(-2px);
+//  //  box-shadow: 0 8px 24px rgba(30, 111, 255, 0.06), 0 2px 8px rgba(0, 0, 0, 0.02);
+//  //  border-color: rgba(30, 111, 255, 0.15);
+//  //}
+//}
+
+.spc-section-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--jvs-text-color, #363b4c);
+  position: relative;
+  //padding-left: 12px;
+  display: flex;
+  align-items: center;
+  height: 20px;
+
+  //&::before {
+  //  content: "";
+  //  position: absolute;
+  //  left: 0;
+  //  top: 2px;
+  //  bottom: 2px;
+  //  width: 4px;
+  //  border-radius: 2px;
+  //  background: linear-gradient(180deg, #1e6fff 0%, #4facfe 100%);
+  //}
+}
+
+.spc-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  font-size: 12px;
+  border-radius: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  &.status-success {
+    color: #2e7d32;
+    background-color: #e8f5e9;
+    border: 1px solid #c8e6c9;
+  }
+  &.status-danger {
+    color: #c62828;
+    background-color: #ffebee;
+    border: 1px solid #ffcdd2;
+  }
+  &.status-warning {
+    color: #ef6c00;
+    background-color: #fff3e0;
+    border: 1px solid #ffe0b2;
+  }
+  &.status-info {
+    color: #616161;
+    background-color: #f5f5f5;
+    border: 1px solid #e0e0e0;
+  }
+}

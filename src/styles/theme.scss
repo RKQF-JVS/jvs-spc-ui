@@ -1,0 +1,23 @@
+:root {
+  /* 基础配色 */
+  --jvs-primary-color: #1e6fff;
+  --jvs-success-color: #36b452;
+  --jvs-text-color: #363b4c;
+  --jvs-text-light-color: #fff;
+  --jvs-background-light: #fff;
+  --jvs-placeholder-color: #6f7588;
+  --jvs-explain-color: #6f7588;
+  --jvs-icon-btn-color: #6f7588;
+  --jvs-background: #f5f6f7;
+  --jvs-disabled-color: #d7d8db;
+  --jvs-menu-background: rgba(221, 234, 255, 0.2);
+  --jvs-menu-active-back: #ddeaff;
+  --jvs-border-color: rgb(238, 239, 240);
+  --jvs-border-darker-color: #d7d8db;
+  --jvs-empty-text-color: #3d3d3d;
+  /* 自定义 tag 组件配色 */
+  --jvs-tag-primary-color: #1e6fff;
+  --jvs-tag-primary-back: rgba(30, 111, 255, 0.12);
+  --jvs-tag-level-2-color: #ff194c;
+  --jvs-tag-level-2-back: rgba(255, 25, 76, 0.12);
+}

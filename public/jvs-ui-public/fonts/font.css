@@ -1,0 +1,15 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: 'SourceHanSansCN-Bold';
+  src: url('SourceHanSansCN/SourceHanSansCN-Bold.ttf')  format('truetype');
+}
+
+@font-face {
+  font-family: 'SourceHanSansCN-Medium';
+  src: url('SourceHanSansCN/SourceHanSansCN-Medium.ttf')  format('truetype');
+}
+@font-face {
+  font-family: 'SourceHanSansCN-Regular';
+  src: url('SourceHanSansCN/SourceHanSansCN-Regular.ttf')  format('truetype');
+}

@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5208643 */
+  src: url('iconfont.woff2?t=1783736542511') format('woff2'),
+       url('iconfont.woff?t=1783736542511') format('woff'),
+       url('iconfont.ttf?t=1783736542511') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-rili:before {
+  content: "\ea4b";
+}
+
+.icon-weixuanzhong:before {
+  content: "\ea4c";
+}
+
+.icon-shouqi:before {
+  content: "\ea4a";
+}
+
+.icon-xinjian:before {
+  content: "\ea41";
+}
+
+.icon-shaixuan:before {
+  content: "\ea3f";
+}
+
+.icon-xiazai:before {
+  content: "\ea40";
+}
+
+.icon-shuaxin:before {
+  content: "\ea42";
+}
+
+.icon-biaotitubiao:before {
+  content: "\ea43";
+}
+
+.icon-xuanzhong:before {
+  content: "\ea44";
+}
+
+.icon-shangchuan:before {
+  content: "\ea45";
+}
+
+.icon-zhankai:before {
+  content: "\ea46";
+}
+
+.icon-shezhi:before {
+  content: "\ea47";
+}
+
+.icon-a-xiazai1:before {
+  content: "\ea48";
+}
+
+.icon-sousuo:before {
+  content: "\ea49";
+}
+
