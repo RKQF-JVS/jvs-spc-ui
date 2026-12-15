@@ -210,7 +210,23 @@ const instance: AxiosInstance
 - 问题反馈: https://gitee.com/software-minister/jvs-spc-ui/issues
 
 
+试用账号：微信扫码即可登陆，如需要账号密码试用，请二维码联系我们
+技术交流与商务支持
 
+<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/ceb2f510-c9ff-46e8-bbc7-8fd71e77764e" />
+
+
+
+联系商务
+
+<img width="266" height="362" alt="微信图片_20261109113305_84_98" src="https://github.com/user-attachments/assets/3e59894a-fb74-4333-a288-4041d02a334b" />
+
+
+官网：http://www.bctools.cn/
+
+邮箱：13983607003@139.com
+
+微信：ruanjbz
 
 
 
